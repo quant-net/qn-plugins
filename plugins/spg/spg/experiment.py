@@ -46,6 +46,7 @@ class SPGQnodeUCBSequence(AgentSequences):
 
 class SinglePhotonGeneration(Experiment):
     name = "Single Photon Generation"
+    exp_type = "spg"
     agent_sequences = [SPGQnodeLBNLSequence, SPGQnodeUCBSequence]
 
     def get_sequence(self, agent_index):
