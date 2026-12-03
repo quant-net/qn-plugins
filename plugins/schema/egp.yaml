@@ -49,6 +49,8 @@ components:
               type: string
             fidelity:
               type: number
+            owner:
+              type: string
     EGPQuery:
       title: egpQuery
       type: object
