@@ -55,6 +55,7 @@ class RepeaterEGP(AgentSequences):
 
 class EntanglementGeneration(Experiment):
     name = "Entanglement Generation"
+    exp_type = "egp"
     agent_sequences = [EGPQnodeSequence, EGPQnodeSequence, EGPBSMnodeSequence]
 
     def get_sequence(self, agent_index):

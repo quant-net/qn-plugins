@@ -126,6 +126,7 @@ class DQCLogic:
 
         class DynamicExperiment(Experiment):
             name = exp_name
+            exp_type = "dqc"
             agent_sequences = []
 
             @classmethod

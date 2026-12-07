@@ -29,6 +29,7 @@ class QnodeUCBSequence(AgentSequences):
 
 class BSMExperiment(Experiment):
     name = "BSM"
+    exp_type = "bsm"
     agent_sequences = [QnodeLBNLSequence, QnodeUCBSequence, BSMnodeLBNLSequence]
 
     def get_sequence(self, agent_index):
